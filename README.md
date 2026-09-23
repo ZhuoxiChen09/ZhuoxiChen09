@@ -7,12 +7,15 @@
 
 I build reliable backend and machine-learning systems, with an emphasis on typed interfaces, reproducible workflows, and practical tools people can trust.
 
-I'm a UC San Diego senior studying **Cognitive Science (Machine Learning & Neural Computation)** and **Mathematics–Applied Science**, with minors in Computer Science and Philosophy.
+I'm a UC San Diego senior studying **Cognitive Science (Machine Learning & Neural Computation)** and **Mathematics–Applied Science**, with a minor in Philosophy and a planned minor in Computer Science.
 
 ## Currently
 
 - **Backend Intern, Signalor** — building and testing operational safeguards for a multi-tenant Kafka/PostgreSQL data pipeline using TypeScript.
-- **AI Agent & Workflow Engineer Intern, Washon MedData** — developing API-first, supervised AI workflows with explicit evaluation and reproducible outputs.
+
+## Recent experience
+
+- **AI Agent & Workflow Engineer Intern, Washon MedData** (Jun 2026–Sep 2026) — built API-first, supervised AI workflows with explicit evaluation and reproducible outputs.
 
 ## Selected work
 
