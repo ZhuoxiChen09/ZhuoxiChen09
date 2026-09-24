@@ -2,12 +2,13 @@
 <p align="center"><strong>Backend & AI Engineer · UC San Diego ’27</strong></p>
 <p align="center">
   <a href="mailto:chenzhuoxi458@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/zhuoxi-chen09/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/zhuoxi-chen09/">LinkedIn</a> ·
+  <a href="https://drive.google.com/file/d/1vwxEn6lcXiSiTCnq77Sh4szdDt27fjfU/view?usp=sharing">Resume</a>
 </p>
 
 I build reliable backend and machine-learning systems, with an emphasis on typed interfaces, reproducible workflows, and practical tools people can trust.
 
-I'm a UC San Diego senior studying **Cognitive Science (Machine Learning & Neural Computation)** and **Mathematics–Applied Science**, with a minor in Philosophy and a planned minor in Computer Science.
+I'm a UC San Diego senior studying **Cognitive Science (Machine Learning & Neural Computation)** and **Mathematics–Applied Science**, with a minor in Philosophy.
 
 ## Currently
 
@@ -47,4 +48,4 @@ Reproducible analysis of neuronal electrophysiology and morphology data using di
 - Applied ML that is measurable, interpretable, and reproducible
 - Research automation that removes repetitive work without hiding important decisions
 
-<p align="center"><sub>Last updated: August 2026</sub></p>
+<p align="center"><sub>Last updated: September 2026</sub></p>
