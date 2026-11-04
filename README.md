@@ -1,51 +1,48 @@
-<h1 align="center">Zhuoxi “Derrick” Chen</h1>
-<p align="center"><strong>Backend & AI Engineer · UC San Diego ’27</strong></p>
-<p align="center">
-  <a href="mailto:chenzhuoxi458@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/zhuoxi-chen09/">LinkedIn</a> ·
-  <a href="https://drive.google.com/file/d/1vwxEn6lcXiSiTCnq77Sh4szdDt27fjfU/view?usp=sharing">Resume</a>
-</p>
+# Zhuoxi (Derrick) Chen
 
-I build reliable backend and machine-learning systems, with an emphasis on typed interfaces, reproducible workflows, and practical tools people can trust.
+**Software, Backend & Applied AI | UC San Diego | Expected March 2027**
 
-I'm a UC San Diego senior studying **Cognitive Science (Machine Learning & Neural Computation)** and **Mathematics–Applied Science**, with a minor in Philosophy.
+[Email](mailto:chenzhuoxi458@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zhuoxi-chen09/) · [Resume](https://drive.google.com/file/d/1vwxEn6lcXiSiTCnq77Sh4szdDt27fjfU/view)
 
-## Currently
+I build backend software, data workflows, and applied AI tools with an emphasis on validation and reproducible evaluation. I am completing B.S. degrees in **Cognitive Science (Machine Learning & Neural Computation)** and **Mathematics–Applied Science** at UC San Diego, with expected graduation in **March 2027**. I am seeking 2027 new-graduate opportunities in software engineering, backend engineering, applied AI, and data science.
 
-- **Backend Intern, Signalor** — building and testing operational safeguards for a multi-tenant Kafka/PostgreSQL data pipeline using TypeScript.
+## Experience
 
-## Recent experience
-
-- **AI Agent & Workflow Engineer Intern, Washon MedData** (Jun 2026–Sep 2026) — built API-first, supervised AI workflows with explicit evaluation and reproducible outputs.
+- **Backend Intern, Signalor** — TypeScript integrity checks for a multi-tenant Kafka/PostgreSQL pipeline and shared Python/TypeScript collector validation.
+- **AI Agent & Workflow Engineer Intern, Washon MedData** (June–September 2026) — PostgreSQL persistence for a FastAPI campaign pipeline and execution verification distinguishing live, mock, fallback, and failed tasks.
+- **Computer Science Intern, Millenia Ventures** (January–June 2026) — Python founder–investor matching across eight weighted criteria, a five-component readiness score, and six financial calculations.
+- **Research Assistant, S. Leutgeb Lab, UC San Diego** (April 2025–March 2026) — semi-automated Java/ImageJ measurements with standardized regions of interest and quantitative CSV outputs.
+- **Research & Development Intern, EnCureGen Pharmaceuticals** (August–September 2025) — Python/pandas cleaning, deduplication, and validation of IEDB peptide datasets.
+- **Undergraduate Instructional Apprentice, UCSD Cognitive Science Department** (September 2024–August 2025) — student support in Introduction to Python and Sensation and Perception through labs, discussions, programming help, and explanations of course concepts.
+- **UC San Diego Mentor Collective Mentor** (September 2024–June 2026) — academic planning, campus adjustment, and study support for new students.
 
 ## Selected work
 
-### [leadsheet-to-audio](https://github.com/ZhuoxiChen09/leadsheet-to-audio)
-End-to-end neural music system that harmonizes melodies with a from-scratch Transformer and renders polyphonic audio with a DDSP-style synthesizer. Achieved **58% top-1** and **91% top-5 chord accuracy**.
-
-### [midi-audio-music-classification](https://github.com/ZhuoxiChen09/midi-audio-music-classification)
-Hybrid classical and deep-learning ensembles for composer identification, sequence prediction, and multi-label audio tagging. Reached **0.663 test accuracy** for composer ID and **0.637 test mAP** for tagging.
+### DEUCE — Tennis Prediction and Evaluation Toolkit
+Offline Streamlit project using calibrated logistic regression and date-grouped walk-forward evaluation. Evaluated 1,072 out-of-sample predictions from 1,232 historical matches and built reproducible model artifacts with checksums and bundle validation. The bundled-data demo is maintained privately; no public deployment is claimed.
 
 ### [calendar_mvp](https://github.com/ZhuoxiChen09/calendar_mvp)
 TypeScript/Node.js API and React interface that turn syllabus text or PDFs into prioritized coursework using structured LLM outputs.
 
 ### [th-intensity-measurement](https://github.com/ZhuoxiChen09/th-intensity-measurement)
-Java/ImageJ research tool that standardizes ROI placement, calibration, and CSV export for tyrosine-hydroxylase measurements in Parkinsonian mouse-model research.
+Java/ImageJ research tool for semi-automated tyrosine hydroxylase intensity measurement, region-of-interest placement, calibration, and CSV export.
+
+### [leadsheet-to-audio](https://github.com/ZhuoxiChen09/leadsheet-to-audio)
+Neural music project combining melody harmonization and polyphonic audio synthesis.
+
+### [midi-audio-music-classification](https://github.com/ZhuoxiChen09/midi-audio-music-classification)
+Classical and deep-learning approaches to composer identification, sequence prediction, and multi-label audio tagging.
 
 ### [allen-cell-types-analysis](https://github.com/ZhuoxiChen09/allen-cell-types-analysis)
-Reproducible analysis of neuronal electrophysiology and morphology data using dimensionality reduction, clustering, and supervised classification.
+Analysis of neuronal electrophysiology and morphology data using dimensionality reduction, clustering, and classification.
 
-## Tools I work with
+## Tools
 
-- **Languages:** Python, TypeScript/JavaScript, Java, SQL, MATLAB
-- **Backend & data:** FastAPI, Node.js, PostgreSQL, SQLite, REST APIs, Kafka
-- **ML & research:** PyTorch, scikit-learn, XGBoost, pandas, NumPy, Hugging Face, ImageJ/Fiji
-- **Frontend & workflow:** React, Vite, Streamlit, Git, CI/CD
+- **Programming:** Python, TypeScript/JavaScript, Java, SQL, MATLAB
+- **Backend and data:** FastAPI, Node.js, PostgreSQL, SQLite, REST APIs, Kafka
+- **ML and research:** PyTorch, scikit-learn, pandas, NumPy, ImageJ/Fiji
+- **Frontend and workflow:** React, Streamlit, Git, automated testing
 
-## What I care about
+**Spoken languages:** Mandarin and Cantonese (native)
 
-- Backend and data systems with clear contracts and failure modes
-- Applied ML that is measurable, interpretable, and reproducible
-- Research automation that removes repetitive work without hiding important decisions
-
-<p align="center"><sub>Last updated: September 2026</sub></p>
+Last updated: November 2026
