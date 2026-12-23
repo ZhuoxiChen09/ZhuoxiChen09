@@ -1,8 +1,6 @@
 # Zhuoxi (Derrick) Chen
 
-I’m a UC San Diego student pursuing 2027 new-grad roles in **machine learning engineering** and **data analytics**. I study Cognitive Science (Machine Learning and Neural Computation) and Mathematics–Applied Science, and expect to graduate in June 2027.
-
-I like questions where the answer depends on how you measure it. In music classification, I evaluate whether models can identify a composer or tag an audio clip. At Signalor, I build checks that help engineers tell whether data made it through a pipeline and whether one customer’s records stayed separate from another’s.
+I work on data pipelines and test whether machine learning models hold up under the conditions they would face in use. I’m a Backend Intern at Signalor and study Cognitive Science (Machine Learning and Neural Computation) and Mathematics–Applied Science at UC San Diego, graduating in June 2027.
 
 [LinkedIn](https://www.linkedin.com/in/zhuoxi-chen09/)
 
@@ -10,12 +8,13 @@ I like questions where the answer depends on how you measure it. In music classi
 
 | Project | Question and result |
 | --- | --- |
-| [MIDI and audio classification](https://github.com/ZhuoxiChen09/midi-audio-music-classification) | Can a model identify a composer from the notes alone? An ensemble of gradient-boosted trees and a Transformer reached **66.3% held-out accuracy across eight composers**. A separate ten-label audio tagging ensemble reached **0.637 held-out mean average precision**. |
-| [Spotify rank analysis](https://github.com/ZhuoxiChen09/spotify-popularity-prediction) | How closely do streaming and playlist metrics track rank among 4,600 songs? Across four nearest-neighbor regressions, the best by cross-validation used five distance-weighted neighbors. Its held-out RMSE was **796 rank positions**, a substantial error for individual predictions. |
+| [Semiconductor inspection](https://github.com/ZhuoxiChen09/secom-inspection-prioritization) | Can a model choose which production units to inspect? With a 10% inspection budget, five models caught an average of **17% of failures when ranking future units**, against 26% in a matched control that removed the effect of time. [Try the budget explorer](https://zhuoxichen09.github.io/secom-inspection-prioritization/). |
+| [MIDI and audio classification](https://github.com/ZhuoxiChen09/midi-audio-music-classification) | Can a model identify a composer from the notes alone? Gradient-boosted trees combined with a Transformer reached **66.3% held-out accuracy across eight composers**. A separate ten-label audio tagging ensemble reached **0.637 held-out mean average precision**. |
+| [Rally ML](https://github.com/ZhuoxiChen09/rally-ml) | How do you teach forecasting to someone new to machine learning? An interactive lesson built around tennis matches, with the first of ten planned chapters [ready to play](https://zhuoxichen09.github.io/rally-ml/). |
 | [ImageJ measurement tool](https://github.com/ZhuoxiChen09/th-intensity-measurement) | How can a researcher measure the same four brain regions across images? A Java tool places calibrated regions, allows manual adjustment, and exports area and intensity measurements to CSV. |
-| [Melody to audio](https://github.com/ZhuoxiChen09/leadsheet-to-audio) | A PyTorch Transformer harmonizes a melody, then a separate synthesizer renders it. The repository includes the [resulting audio](https://github.com/ZhuoxiChen09/leadsheet-to-audio/blob/main/continuous_conditioned.mp3). |
+| [Melody to audio](https://github.com/ZhuoxiChen09/leadsheet-to-audio) | Can a small model harmonize a melody? A PyTorch Transformer adds the chords, then a separate synthesizer renders the [resulting audio](https://github.com/ZhuoxiChen09/leadsheet-to-audio/blob/main/continuous_conditioned.mp3). |
 
-Other projects include a [local retrieval and question-answering pipeline](https://github.com/ZhuoxiChen09/mini-rag) and a [syllabus parsing API](https://github.com/ZhuoxiChen09/calendar_mvp).
+Other projects include a [Spotify rank analysis](https://github.com/ZhuoxiChen09/spotify-popularity-prediction), a [local retrieval and question-answering pipeline](https://github.com/ZhuoxiChen09/mini-rag), and a [syllabus parsing API](https://github.com/ZhuoxiChen09/calendar_mvp).
 
 ## Experience
 
@@ -38,4 +37,4 @@ Other projects include a [local retrieval and question-answering pipeline](https
 
 Mandarin and Cantonese (native)
 
-Last updated: November 26, 2026
+Last updated: December 22, 2026
