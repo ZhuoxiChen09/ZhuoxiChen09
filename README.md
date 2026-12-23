@@ -2,7 +2,7 @@
 
 I work on data pipelines and test whether machine learning models hold up under the conditions they would face in use. I’m a Backend Intern at Signalor and study Cognitive Science (Machine Learning and Neural Computation) and Mathematics–Applied Science at UC San Diego, graduating in June 2027.
 
-[LinkedIn](https://www.linkedin.com/in/zhuoxi-chen09/)
+[Website](https://zhuoxichen09.github.io/) · [LinkedIn](https://www.linkedin.com/in/zhuoxi-chen09/)
 
 ## Selected work
 
